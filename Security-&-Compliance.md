@@ -7,7 +7,7 @@ _This writing is from a DevOps perspective based on personal job experience over
 
 In many organizations there's a lot of rules in place to ensure data is protected, to ensure clients don't get ripped off, to ensure companies are being honest & transparent with their financials and more. The way these different security initiatives are formally enforced are through compliance rules and audits such as PCI (various levels depending on the number of transactions you're dealing with), SOCI, SOCII & so on.
 
-How many have you been in a situation where seemingly last minute you're informed that there's an audit happening internally to prep for the external audit, then people scramble to try to resolve any outstanding items on a checklist? 
+How many of you been in a situation where seemingly last minute you're informed that there's an audit happening internally to prep for the external audit, then people scramble to try to resolve any outstanding items on a checklist? 
 
 In most companies that are more focused on new features as opposed to tech debt this is always a pain. A lot of these compliance rules seem to stem from a different time when infrastructure was in a data center & they don't always seem up to date with the ever changing technical landscape. \
 For example rules that are focused on 'server' account security when you're infrastructure is in the cloud and servers are ephemeral. 
