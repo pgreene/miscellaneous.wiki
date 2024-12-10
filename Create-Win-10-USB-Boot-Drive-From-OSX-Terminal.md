@@ -8,7 +8,7 @@ _NOTE: OSX by default does NOT provide you with the File System you need to prop
 
 ## High Level Steps
 <ol>
-<li> Download and Install <a href="https://www.tuxera.com/products/tuxera-ntfs-for-mac/download/">Tuxera</a> so that you can format your USB Key with NTFS </li>
+<li> Download and Install <a href="https://ntfsformac.tuxera.com/">Tuxera</a> so that you can format your USB Key with NTFS </li>
 <li> Erase your USB Key formatting it as NTFS with MBR </li>
 <li> Add windows ISO onto your newly formatted USB Key</li>
 </ol>
